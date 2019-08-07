@@ -1,5 +1,4 @@
-Document files (PDF, Doc files) for the website are all stored in the 'files' folder of the Github repository and are organized in their respective folders. The step-by-step guide for adding / deleting a document file are listed in [Isomer documentation for Github repository](https://isomer.gov.sg/documentation/github-repository/overview/).
-<a href="https://isomer.gov.sg/documentation/github-repository/overview/" target="_blank">Test<a/>
+Document files (PDF, Doc files) for the website are all stored in the 'files' folder of the Github repository and are organized in their respective folders. The step-by-step guide for adding / deleting a document file are listed in [Isomer documentation for Github repository](https://isomer.gov.sg/documentation/github-repository/overview/){:target="_blank"}.
 
 Essentially, the steps are:
 
