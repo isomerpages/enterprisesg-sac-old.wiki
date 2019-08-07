@@ -1,4 +1,4 @@
-## Introduction - Why Markdown and YAML?
+## Why Markdown and YAML?
 
 Traditionally, in order to edit a website, one had to write in pure HTML. This is challenging for website administrators who had limited experience with HTML as it is not immediately readable or intuitive to non-experienced users.
 
