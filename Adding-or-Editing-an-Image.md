@@ -41,5 +41,5 @@ Images are displayed in their full width and height in the centre of each page b
 * To add an image caption below the image, we enclose the caption text with asterisk (*) or underscore(_) as an italic text as shown below:
 ```
 ![Image Title](image-path)
-*Image Caption Text*
+_Image Caption Text_
 ```
